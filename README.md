@@ -78,7 +78,7 @@ Use a new semester-project repository. Keep the original `vistula-task-manager` 
 
 ## Screenshots
 
-Add screenshots of the running application here before final submission. The screenshots should show the real interface and avoid exposing information the team does not want publicly visible.
+![Task Manager Plus task list and controls](docs/task-manager-demo.png)
 
 ## Verification
 
