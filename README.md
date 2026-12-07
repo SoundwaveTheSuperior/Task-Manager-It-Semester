@@ -69,6 +69,8 @@ Allowed statuses: `TODO`, `IN_PROGRESS`, `DONE`. Allowed priorities: `LOW`, `MED
 
 For local work, Spring Boot uses an H2 file database. For PostgreSQL hosting, set `SPRING_DATASOURCE_URL`, `SPRING_DATASOURCE_USERNAME`, and `SPRING_DATASOURCE_PASSWORD` in the host's environment settings. Do not commit credentials.
 
+The deployed application is available at [https://task-manager-it-semester-production.up.railway.app/](https://task-manager-it-semester-production.up.railway.app/). The Railway free plan may put the service to sleep when idle, so the first request after a pause can take longer to load.
+
 ## Architecture
 
 See [docs/architecture.md](docs/architecture.md).
@@ -79,5 +81,5 @@ Use a new semester-project repository. Keep the original `vistula-task-manager` 
 
 ## Status
 
-Project scaffold prepared. Add actual screenshots, deployment URL, and verified run/API results before submitting in Platon.
+The application is deployed and accessible at the URL above. Add actual screenshots, both team members' names and contributions, and verified run/API results before submitting in Platon.
 
