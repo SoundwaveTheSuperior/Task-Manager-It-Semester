@@ -36,7 +36,7 @@ mvn spring-boot:run
 Open <http://localhost:8080>. The local database is stored under `./data/` and remains available after restarting the application.
 
 ## REST API
-
+Detailed endpoint documentation and request examples are available in [docs/api.md](docs/api.md).
 Base URL: `http://localhost:8080/api/tasks`
 
 | Method | Endpoint | Purpose |
@@ -82,9 +82,9 @@ Add screenshots of the running application here before final submission. The scr
 
 ## Verification
 
-The application has been run locally. Manual checks confirmed that the task controls work and that locally saved tasks remain after restarting the application. The deployed URL was also opened successfully. Record any API checks and database-persistence checks performed against the hosted deployment here.
+The application was run locally, and manual checks confirmed that the task controls work and locally saved tasks remain after restarting the app. The deployed application opened successfully. A temporary task was created in the hosted application, remained after a browser refresh, and was then deleted. The hosted REST API and persistence across a Railway redeployment or restart have not yet been verified.
 
 ## Status
 
-The application is implemented and deployed. Before submitting in Platon, add real screenshots, both team members' names and actual contributions, and confirm persistent storage and the REST API on the hosted deployment.
+The application is implemented and deployed. The hosted interface and task persistence after a browser refresh have been checked. The hosted REST API and persistence across a Railway redeployment or restart still need verification. Before submitting in Platon, add screenshots of the real application and document each team member's actual contribution. The repository history currently shows contributions from the SoundwaveTheSuperior account.
 
