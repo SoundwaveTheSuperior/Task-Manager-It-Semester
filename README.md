@@ -2,12 +2,9 @@
 
 A semester-project version of the Vistula Task Manager. It keeps the original assignment separate and adds a Java REST backend, persistent SQL storage, task categories, priorities, statuses, due dates, and filters.
 
-## Team
+## Team contributions
 
-- Team member 1 (add name and contribution)
-- Team member 2 (add name and contribution)
-
-Before submission, add each team member name and actual contribution.
+Before final submission, add both team members' names and the work each person actually completed. Use Git commits and pull requests to demonstrate collaboration. The current repository history shows contributions from the SoundwaveTheSuperior account; add the other member's real contribution after confirming it with them.
 
 ## Features
 
@@ -67,9 +64,9 @@ Allowed statuses: `TODO`, `IN_PROGRESS`, `DONE`. Allowed priorities: `LOW`, `MED
 
 ## Database and deployment
 
-For local work, Spring Boot uses an H2 file database. For PostgreSQL hosting, set `SPRING_DATASOURCE_URL`, `SPRING_DATASOURCE_USERNAME`, and `SPRING_DATASOURCE_PASSWORD` in the host's environment settings. Do not commit credentials.
+For local work, Spring Boot uses an H2 file database at `./data/taskmanager`. The app can also use PostgreSQL when `SPRING_DATASOURCE_URL`, `SPRING_DATASOURCE_USERNAME`, and `SPRING_DATASOURCE_PASSWORD` are configured. Do not commit credentials.
 
-The deployed application is available at [https://task-manager-it-semester-production.up.railway.app/](https://task-manager-it-semester-production.up.railway.app/). The Railway free plan may put the service to sleep when idle, so the first request after a pause can take longer to load.
+The deployed application is available at [https://task-manager-it-semester-production.up.railway.app/](https://task-manager-it-semester-production.up.railway.app/). It runs on Railway's free tier and may sleep when idle, so the first request after a pause can take longer to load. Persistent database storage on the hosted service still needs to be confirmed in Railway; local H2 persistence has been checked by restarting the app.
 
 ## Architecture
 
@@ -79,7 +76,15 @@ See [docs/architecture.md](docs/architecture.md).
 
 Use a new semester-project repository. Keep the original `vistula-task-manager` assignment unchanged. Both students should contribute through commits and pull requests; document the actual division of work here.
 
+## Screenshots
+
+Add screenshots of the running application here before final submission. The screenshots should show the real interface and avoid exposing information the team does not want publicly visible.
+
+## Verification
+
+The application has been run locally. Manual checks confirmed that the task controls work and that locally saved tasks remain after restarting the application. The deployed URL was also opened successfully. Record any API checks and database-persistence checks performed against the hosted deployment here.
+
 ## Status
 
-The application is deployed and accessible at the URL above. Add actual screenshots, both team members' names and contributions, and verified run/API results before submitting in Platon.
+The application is implemented and deployed. Before submitting in Platon, add real screenshots, both team members' names and actual contributions, and confirm persistent storage and the REST API on the hosted deployment.
 
